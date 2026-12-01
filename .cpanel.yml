@@ -1,0 +1,6 @@
+# Used only if you deploy with cPanel's "Git Version Control" instead of the GitHub Action.
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp -R public/. $DEPLOYPATH
