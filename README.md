@@ -19,4 +19,4 @@ Website for FRA Accounting & Bookkeeping, Dubai. Plain HTML and CSS with a small
 
 ## Before going live
 
-Search `public/index.html` for these placeholders: `971500000000`, `+971 50 000 0000`, `AED ___`, `Monday to Saturday`, and add Furqan's photo as `public/assets/furqan.jpg`.
+Search `public/index.html` for these placeholders: `971565325960`, `+971 56 532 5960`, `AED ___`, `Monday to Saturday`, and add Furqan's photo as `public/assets/furqan.jpg`.
