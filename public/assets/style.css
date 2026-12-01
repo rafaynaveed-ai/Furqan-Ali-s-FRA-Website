@@ -146,3 +146,5 @@ details p{color:var(--soft);margin:10px 0 0}
   .brand small{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+
+.price.quote{font-size:26px;line-height:1.2}
